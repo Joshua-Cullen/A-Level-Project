@@ -1,0 +1,3 @@
+CONVLAYER-10/1-architectureBattleshipsTest2/ConvolutionLayer0.npz
+RESHAPELAYER-(1, 6, 6, 25)/(1, 900)-
+FCLAYER--architectureBattleshipsTest2/FCLayer2.npz

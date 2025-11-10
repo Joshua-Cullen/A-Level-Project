@@ -1,0 +1,43 @@
+Benchmark - Medium algorithm:
+    Average moves to win (10,000 games) = 60.993
+
+Test 1:
+    Miss = -1
+    Hit = 5
+    Sink = 10
+    Win = 100
+    Illegal move = -100
+
+Test 2:
+    Miss = -1 * e^(numTurns/50)
+    Hit = 5 * e^(numTurns/80)
+    Sink = 10 * e^(numTurns/120)
+    Win = 100
+    Illegal move = -100
+
+    Average moves to win (10,000 games) = 64.6241
+
+    Average moves to win v2 (10,000 games) = 58.7256
+
+Test 3:
+    Miss = -1 * e^(numTurns/50)
+    Hit = 5 * e^(numTurns/80)
+    Sink = 10 * e^(numTurns/90)
+    Win = 100
+    Illegal move = -100
+
+    Average moves to win (10,000 games) = 66.0259 
+
+Test 4:
+    Miss = -1 * math.e**(self.numTurns/50)
+    Hit = -1 * math.e**(self.numTurns/70) + 6
+    Sink = -1 * math.e**(self.numTurns/50) + 11
+    Win = 100
+    Illegal move = -100
+
+Test 5:
+    Miss = -1 * math.e**(self.numTurns/50)
+    Hit = 5
+    Sink = 10 
+    Win = -numTurns + 200 
+    Illegal move = -100
